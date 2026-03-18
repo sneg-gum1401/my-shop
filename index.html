@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой магазин - рабочие кнопки</title>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🛒 AgileShop</div>
+    <div class="cart" onclick="toggleCart()">
+      <span>Корзина</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </div>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <h3>Категории</h3>
+      <button class="filter-btn active" onclick="filterProducts('all')">Все товары</button>
+      <button class="filter-btn" onclick="filterProducts('electronics')">📱 Электроника</button>
+      <button class="filter-btn" onclick="filterProducts('clothing')">👕 Одежда</button>
+      <button class="filter-btn" onclick="filterProducts('books')">📚 Книги</button>
+      
+      <div class="devops-info">
+        <h4>DevOps статус</h4>
+        <p>Версия: <span id="version">1.0.0</span></p>
+        <p>Товаров в базе: <span id="productsCount">8</span></p>
+      </div>
+    </aside>
+
+    <section class="products" id="productsContainer">
+     
+    </section>
+  </main>
+
+  <div class="cart-modal" id="cartModal">
+    <div class="cart-modal-content">
+      <span class="close-modal" onclick="toggleCart()">&times;</span>
+      <h2>Ваша корзина</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total" id="cartTotal">Итого: 0 ₽</div>
+      <button class="clear-cart-btn" onclick="clearCart()">Очистить корзину</button>
+      <button class="close-btn" onclick="toggleCart()">Закрыть</button>
+    </div>
+  </div>
+
+  <div id="notification" class="notification"></div>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
